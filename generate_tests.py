@@ -6,7 +6,8 @@
     python3 generate_tests.py --run ALU_32_BIT CONTROL  run only these tests
 
 RAM_512_BY_32 and main simulate thousands of flip-flops and can run out of memory
-(they did on an 8 GB laptop), so --run skips them unless you name them.
+(they did on an 8 GB laptop). --run includes them; with little memory, name only
+the other tests.
 
 Generated (the original .circ files are never modified):
     tests/circuits/*.circ         copies in which unlabelled pins get a label
@@ -653,9 +654,6 @@ def run(selected):
     failures = 0
     for t in TESTS:
         if selected and t.name not in selected:
-            continue
-        if not selected and t.name in HEAVY:
-            print(f"SKIP  {t.name:22} needs a lot of memory; name it to run it")
             continue
         result = subprocess.run(
             command + ["--test-vector", t.circuit, str(VECTORS / f"{t.name}.txt"),
