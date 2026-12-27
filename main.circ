@@ -25,12 +25,12 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#IS_ZERO.circ" name="13"/>
-  <lib desc="file#BIT_EXTENDER.circ" name="14"/>
-  <lib desc="file#RAM_ROW_2.circ" name="15"/>
+  <lib desc="file#ALU32.circ" name="13"/>
+  <lib desc="file#CONTROL.circ" name="14"/>
+  <lib desc="file#IS_ZERO.circ" name="15"/>
   <lib desc="file#PC.circ" name="16"/>
-  <lib desc="file#CONTROL.circ" name="17"/>
-  <lib desc="file#ALU32.circ" name="18"/>
+  <lib desc="file#BIT_EXTENDER.circ" name="17"/>
+  <lib desc="file#RAM_ROW_2.circ" name="18"/>
   <main name="main"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -5503,38 +5503,38 @@
       <a name="facing" val="south"/>
       <a name="size" val="30"/>
     </comp>
-    <comp lib="15" loc="(5120,10740)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,11500)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,12260)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,13020)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,13780)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,14540)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,15300)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,16060)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,16820)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,17580)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,18340)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,19100)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,19860)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,20620)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,21380)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,22140)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,22900)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,23660)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,24420)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,25180)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,25940)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,26700)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,27460)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,3890)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,4660)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,5420)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,6180)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,6940)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,7700)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,8460)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,9220)" name="RAM_ROW_2"/>
-    <comp lib="15" loc="(5120,9980)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,10740)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,11500)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,12260)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,13020)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,13780)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,14540)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,15300)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,16060)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,16820)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,17580)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,18340)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,19100)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,19860)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,20620)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,21380)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,22140)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,22900)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,23660)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,24420)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,25180)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,25940)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,26700)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,27460)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,3890)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,4660)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,5420)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,6180)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,6940)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,7700)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,8460)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,9220)" name="RAM_ROW_2"/>
+    <comp lib="18" loc="(5120,9980)" name="RAM_ROW_2"/>
     <comp lib="9" loc="(8050,25785)" name="Text">
       <a name="text" val="INPUT_ADDR"/>
     </comp>
@@ -13107,10 +13107,6 @@
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1020,250)" name="Splitter">
-      <a name="bit0" val="4"/>
-      <a name="bit1" val="3"/>
-      <a name="bit3" val="1"/>
-      <a name="bit4" val="0"/>
       <a name="facing" val="west"/>
       <a name="fanout" val="5"/>
       <a name="incoming" val="5"/>
@@ -13118,14 +13114,6 @@
     </comp>
     <comp lib="0" loc="(1020,530)" name="Splitter">
       <a name="appear" val="right"/>
-      <a name="bit0" val="8"/>
-      <a name="bit1" val="7"/>
-      <a name="bit2" val="6"/>
-      <a name="bit3" val="5"/>
-      <a name="bit5" val="3"/>
-      <a name="bit6" val="2"/>
-      <a name="bit7" val="1"/>
-      <a name="bit8" val="0"/>
       <a name="facing" val="west"/>
       <a name="fanout" val="9"/>
       <a name="incoming" val="9"/>
@@ -13133,14 +13121,6 @@
     </comp>
     <comp lib="0" loc="(1020,710)" name="Splitter">
       <a name="appear" val="right"/>
-      <a name="bit0" val="8"/>
-      <a name="bit1" val="7"/>
-      <a name="bit2" val="6"/>
-      <a name="bit3" val="5"/>
-      <a name="bit5" val="3"/>
-      <a name="bit6" val="2"/>
-      <a name="bit7" val="1"/>
-      <a name="bit8" val="0"/>
       <a name="facing" val="west"/>
       <a name="fanout" val="9"/>
       <a name="incoming" val="9"/>
@@ -13148,14 +13128,6 @@
     </comp>
     <comp lib="0" loc="(1020,890)" name="Splitter">
       <a name="appear" val="right"/>
-      <a name="bit0" val="8"/>
-      <a name="bit1" val="7"/>
-      <a name="bit2" val="6"/>
-      <a name="bit3" val="5"/>
-      <a name="bit5" val="3"/>
-      <a name="bit6" val="2"/>
-      <a name="bit7" val="1"/>
-      <a name="bit8" val="0"/>
       <a name="facing" val="west"/>
       <a name="fanout" val="9"/>
       <a name="incoming" val="9"/>
@@ -13477,16 +13449,16 @@
       <a name="facing" val="west"/>
     </comp>
     <comp lib="1" loc="(2250,240)" name="AND Gate"/>
-    <comp lib="13" loc="(1940,850)" name="IS_ZERO_CIRC"/>
-    <comp lib="14" loc="(1330,930)" name="EXTENDER"/>
+    <comp lib="13" loc="(1580,930)" name="MUX_2_TO_1_32BIT"/>
+    <comp lib="13" loc="(1940,910)" name="ALU_32_BIT"/>
+    <comp lib="14" loc="(1080,1170)" name="STEP_COUNTER"/>
+    <comp lib="14" loc="(1400,170)" name="INS_TYPE"/>
+    <comp lib="14" loc="(1400,240)" name="CONTROL"/>
+    <comp lib="14" loc="(1400,390)" name="SEQUENCER"/>
+    <comp lib="15" loc="(1940,850)" name="IS_ZERO_CIRC"/>
     <comp lib="16" loc="(410,260)" name="PROGRAM_COUNTER"/>
     <comp lib="16" loc="(410,370)" name="INCREMENT"/>
-    <comp lib="17" loc="(1080,1170)" name="STEP_COUNTER"/>
-    <comp lib="17" loc="(1400,170)" name="INS_TYPE"/>
-    <comp lib="17" loc="(1400,240)" name="CONTROL"/>
-    <comp lib="17" loc="(1400,390)" name="SEQUENCER"/>
-    <comp lib="18" loc="(1580,930)" name="MUX_2_TO_1_32BIT"/>
-    <comp lib="18" loc="(1940,910)" name="ALU_32_BIT"/>
+    <comp lib="17" loc="(1330,930)" name="EXTENDER"/>
     <comp lib="2" loc="(140,240)" name="Multiplexer">
       <a name="facing" val="south"/>
       <a name="selloc" val="tr"/>
